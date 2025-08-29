@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARS Consultant - Your Gateway to International Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .cta-bg {
+            background-color: #10B981; /* A professional green */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-900">
+                <span class="text-emerald-500">ARS</span> Consultant
+            </a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#services" class="text-gray-600 hover:text-emerald-500 transition duration-300">Services</a>
+                <a href="#about" class="text-gray-600 hover:text-emerald-500 transition duration-300">About Us</a>
+                <a href="#team" class="text-gray-600 hover:text-emerald-500 transition duration-300">Our Team</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-emerald-500 transition duration-300">Testimonials</a>
+                <a href="#contact" class="text-gray-600 hover:text-emerald-500 transition duration-300">Contact</a>
+                <a href="#contact" class="bg-emerald-500 text-white px-4 py-2 rounded-full hover:bg-emerald-600 transition duration-300">Get Started</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#services" class="block text-gray-600 hover:text-emerald-500 py-2">Services</a>
+            <a href="#about" class="block text-gray-600 hover:text-emerald-500 py-2">About Us</a>
+            <a href="#team" class="block text-gray-600 hover:text-emerald-500 py-2">Our Team</a>
+            <a href="#testimonials" class="block text-gray-600 hover:text-emerald-500 py-2">Testimonials</a>
+            <a href="#contact" class="block text-gray-600 hover:text-emerald-500 py-2">Contact</a>
+            <a href="#contact" class="block bg-emerald-500 text-white text-center mt-2 px-4 py-2 rounded-full hover:bg-emerald-600 transition duration-300">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white">
+            <div class="container mx-auto px-6 py-32 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">Your Future, Borderless.</h1>
+                <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto">ARS Consultant is your trusted partner in navigating the path to international education. We turn your study abroad dreams into reality.</p>
+                <a href="#contact" class="bg-white text-emerald-600 font-bold py-3 px-8 rounded-full hover:bg-gray-200 transition duration-300 text-lg">Book a Free Consultation</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Our Services</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">We offer comprehensive support at every step of your journey.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="text-emerald-500 mb-4">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v11.494m-9-5.747h18"></path><path d="M9.75 3.104v5.747m4.5-5.747v5.747M5.25 3.104v5.747m13.5-5.747v5.747M3.75 9h16.5M20.25 9v11.494A1.504 1.504 0 0118.746 22H5.254a1.504 1.504 0 01-1.504-1.506V9"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">University Selection</h3>
+                        <p class="text-gray-600">Helping you choose the right university and course that aligns with your career goals and academic profile.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="text-emerald-500 mb-4">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Application Assistance</h3>
+                        <p class="text-gray-600">Guidance on preparing a compelling application, including statement of purpose, letters of recommendation, and resumes.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="text-emerald-500 mb-4">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H7a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Visa Guidance</h3>
+                        <p class="text-gray-600">Expert advice and support throughout the complex visa application process to maximize your chances of success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <img src="https://placehold.co/600x400/a5b4fc/ffffff?text=Our+Mission" alt="ARS Consultant Mission" class="rounded-lg shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/a5b4fc/ffffff?text=Image+Not+Found';">
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose ARS Consultant?</h2>
+                        <p class="text-gray-600 mb-4">Based in the heart of Pakistan, ARS Consultant was founded with a simple mission: to make international education accessible to every aspiring student. Our team of experienced counselors provides personalized guidance, ensuring a smooth and successful transition to your dream university.</p>
+                        <p class="text-gray-600">We pride ourselves on our ethical approach, transparent processes, and a deep commitment to our students' success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Team Section -->
+        <section id="team" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Meet Our Team</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Our dedicated experts are here to guide you.</p>
+                </div>
+                <div class="space-y-12">
+                    <!-- Team Member 1: Armughan Shirazi -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                        <div class="md:w-1/3 text-center">
+                            <img src="https://placehold.co/250x250/c7d2fe/333333?text=A.S." alt="Armughan Shirazi" class="w-48 h-48 rounded-full mx-auto shadow-lg">
+                            <h3 class="text-2xl font-bold mt-4">Armughan Shirazi</h3>
+                            <p class="text-emerald-600 font-semibold">U.S. Representative (New York)</p>
+                        </div>
+                        <div class="md:w-2/3 text-gray-600 text-left">
+                            <p>Based in New York, Armughan Shirazi is a driven professional who combines academic achievement with entrepreneurial success. Beginning his journey at The City School as a campus ambassador, he is now pursuing his education at the City University of New York. Alongside his studies, he has successfully founded and manages three businesses, showcasing his ability to balance leadership, academics, and real-world challenges with excellence. His diverse experience and insight into student life in the U.S. make him a valuable guide for those aspiring to study abroad.</p>
+                        </div>
+                    </div>
+                    <!-- Team Member 2: Asad Raza Sial -->
+                    <div class="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12 mt-12">
+                        <div class="md:w-1/3 text-center">
+                            <img src="https://placehold.co/250x250/ddd6fe/333333?text=A.R.S." alt="Asad Raza Sial" class="w-48 h-48 rounded-full mx-auto shadow-lg">
+                            <h3 class="text-2xl font-bold mt-4">Asad Raza Sial</h3>
+                            <p class="text-emerald-600 font-semibold">Country Head Pakistan</p>
+                        </div>
+                        <div class="md:w-2/3 text-gray-600 text-left">
+                            <p class="mb-4">As a legally qualified professional with an LLB from the University of London, I bring a unique blend of academic, professional, and mentoring expertise to my role as a career counselor and student consultant at ARS Consultants. With extensive experience as A-Level Law faculty at Roots IVY-CMS DHA Rahbar, Salt Academy Bahria Town, and as the founder of Qanoondan Academy for A-Levels (QAAL), I have guided students in achieving academic excellence through tailored mentorship and curriculum-focused instruction.</p>
+                            <p class="mb-4">In addition to my teaching background, I serve as a Legal Associate at Imperium Legal, Attorneys and Corporate Consultants, where I advise on contract law, compliance, and corporate strategy. To further expand my professional scope, I am pursuing the ACCA qualification (expected completion: December 2025), equipping me with advanced knowledge in financial analysis, reporting, and corporate governance.</p>
+                            <p>At ARS Consultants, my mission is to empower students to make informed academic and career choices. I specialize in counseling O/A-Level, undergraduate, and postgraduate students by aligning their individual aspirations with practical opportunities. With a holistic approach that combines legal, financial, and educational expertise, I ensure students not only receive admission guidance but also long-term career direction, helping them thrive in competitive academic and professional landscapes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Success Stories</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Hear from students who trusted us with their future.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <p class="text-gray-600 italic mb-4">"ARS Consultant made the entire process seamless. From shortlisting universities to my visa interview, they were there for me. Highly recommended!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/c7d2fe/ffffff?text=A" alt="Ahmed Khan" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-bold">Ahmed Khan</p>
+                                <p class="text-sm text-gray-500">University of Toronto, Canada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <p class="text-gray-600 italic mb-4">"The counselors are incredibly knowledgeable and patient. They helped me secure a scholarship I didn't even know I was eligible for. Thank you, ARS!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/ddd6fe/ffffff?text=F" alt="Fatima Ali" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-bold">Fatima Ali</p>
+                                <p class="text-sm text-gray-500">Monash University, Australia</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <p class="text-gray-600 italic mb-4">"As someone from a small town in Pakistan, studying in the UK felt like a distant dream. ARS Consultant turned it into my reality. I'm forever grateful."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/e9d5ff/ffffff?text=S" alt="Sana Iqbal" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-bold">Sana Iqbal</p>
+                                <p class="text-sm text-gray-500">University of Manchester, UK</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 cta-bg text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Start Your Journey?</h2>
+                <p class="text-lg mb-8">Contact us today for a free, no-obligation counseling session.</p>
+                <div class="max-w-xl mx-auto">
+                    <form action="https://formspree.io/f/xqadeyee" method="POST" class="grid grid-cols-1 gap-4">
+                        <input type="text" name="name" placeholder="Your Name" class="p-3 rounded-md text-gray-800 focus:outline-none focus:ring-2 focus:ring-emerald-300" required>
+                        <input type="email" name="email" placeholder="Your Email" class="p-3 rounded-md text-gray-800 focus:outline-none focus:ring-2 focus:ring-emerald-300" required>
+                        <textarea name="message" placeholder="Your Message" rows="4" class="p-3 rounded-md text-gray-800 focus:outline-none focus:ring-2 focus:ring-emerald-300" required></textarea>
+                        <button type="submit" class="bg-white text-emerald-600 font-bold py-3 px-8 rounded-full hover:bg-gray-200 transition duration-300 w-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 ARS Consultant. All Rights Reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Proudly serving students across Pakistan.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
